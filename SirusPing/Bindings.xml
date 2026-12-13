@@ -1,5 +1,0 @@
-<Bindings>
-  <Binding name="SIRUSPING_KEY" header="SIRUSPING" runOnUp="true">
-    SirusPing_OnKey(keystate)
-  </Binding>
-</Bindings>
