@@ -112,7 +112,7 @@ end)
 addBtn:SetScript("OnClick", function() msg:SetText(""); cap:Show() end)
 resetBtn:SetScript("OnClick", function()
   for _, k in ipairs(Keys()) do SetBinding(k) end
-  for _, k in ipairs({ "`", "Ё" }) do
+  for _, k in ipairs({ "`" }) do
     local cur = GetBindingAction(k)
     if cur == nil or cur == "" then SetBinding(k, ACTION) end
   end

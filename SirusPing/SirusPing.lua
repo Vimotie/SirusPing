@@ -178,13 +178,12 @@ function SirusPing_OnKey(keystate)
   end
 end
 
--- ===== Default bind: ` (tilde / ё key) =====
+-- ===== Default bind: ` (tilde key, English layout) =====
 local ev = CreateFrame("Frame"); ev:RegisterEvent("PLAYER_LOGIN")
 ev:SetScript("OnEvent", function()
   if not SirusPingDB.boundV2 then
     SirusPingDB.boundV2 = true
-    -- same physical key on English (`) and Russian (Ё) layouts
-    for _, key in ipairs({ "`", "Ё", "ё" }) do
+    for _, key in ipairs({ "`" }) do
       local ok, cur = pcall(GetBindingAction, key)
       if ok and (cur == nil or cur == "" or cur == "SIRUSPING_KEY") then pcall(SetBinding, key, "SIRUSPING_KEY") end
     end
