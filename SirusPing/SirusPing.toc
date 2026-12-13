@@ -1,0 +1,15 @@
+## Interface: 30300
+## Title: SirusPing
+## Notes: Pings with radial wheel (hold key). Retail-style ping system for groups.
+## Version: 1.0.0
+## Author: MomoTi
+## X-Sirus-Update: https://github.com/Vimotie/SirusPing/tree/main/SirusPing
+## X-Category: 1
+## OptionalDeps: SirusHUD
+## SavedVariables: SirusPingDB
+
+SirusPingMaps.lua
+SirusPing.lua
+SirusPingNet.lua
+SirusPingArrow.lua
+SirusPingOptions.lua
